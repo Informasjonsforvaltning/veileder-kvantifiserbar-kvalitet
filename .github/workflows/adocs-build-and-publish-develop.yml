@@ -17,6 +17,7 @@ jobs:
     name: asciidoctor build
     uses: Informasjonsforvaltning/workflows/.github/workflows/specification-github-pages.yaml@main
     with:
+      ref: develop
       program_html: "asciidoctor -D docs -o index.html -a lang=nb docs/main.adoc"
       program_pdf: "asciidoctor-pdf -D docs -o files/veileder-kvantifiserbar-kvalitet.pdf -a lang=nb docs/main.adoc"
       publish_branch: gh-pages
